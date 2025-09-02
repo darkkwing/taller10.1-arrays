@@ -43,9 +43,7 @@ function showList(array) {
 document.addEventListener("DOMContentLoaded", () => {
   
 let filterData= strangeArray.filter((e) => typeof e  === "string");
-let alphData = filterData.sort(function(a,b){
-  return a.localeCompare(b);
-});
+let alphData = filterData.sort((a,b) => a.localeCompare(b));
 
 showList(alphData)
 });
